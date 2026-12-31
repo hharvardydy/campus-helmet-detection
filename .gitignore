@@ -1,0 +1,20 @@
+# Data: never commit campus images or datasets
+data/
+datasets/
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.mov
+*.avi
+
+# Models and training runs
+*.pt
+*.onnx
+runs/
+
+# Secrets and environments
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
